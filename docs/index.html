@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ER-Emby-LogAnalyzer | Emby & FFmpeg Diagnostics</title>
+    <meta name="description" content="High-performance cross-platform desktop application and correlation engine for Emby Server and FFmpeg transcode logs.">
+    <meta property="og:title" content="ER-Emby-LogAnalyzer">
+    <meta property="og:description" content="Cross-platform desktop app & correlation engine for Emby Server and FFmpeg transcode logs.">
+    <meta property="og:image" content="https://eidolf.github.io/ER-Emby-LogAnalyzer/assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+
+<body>
+    <div class="fixed-background"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">🎬 Emby Log Analyzer</a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#tech">Tech Stack</a>
+                <a href="https://github.com/Eidolf/ER-Emby-LogAnalyzer" target="_blank" rel="noopener noreferrer" class="github-btn">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">Production-Ready • Windows & Linux</div>
+                <h1>Diagnose Playback <span class="text-gradient">Root Causes</span></h1>
+                <p>Correlates Emby Server logs, FFmpeg transcode logs, and Android client diagnostics to pinpoint hardware acceleration, storage, network, or codec failures with confidence scores.</p>
+                <div class="hero-btns">
+                    <a href="https://github.com/Eidolf/ER-Emby-LogAnalyzer" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
+                    <a href="#features" class="btn btn-secondary">Explore Features</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-logo-card">
+                    <img src="assets/logo.png" alt="Emby Log Analyzer Logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Key <span class="text-gradient">Features</span></h2>
+                <p>Built for home media administrators who want fast, evidence-backed answers.</p>
+            </div>
+            <div class="features-grid">
+                <div class="glass-card">
+                    <div class="card-icon">🔗</div>
+                    <h3>Multi-Log Correlation</h3>
+                    <p>Links Emby playback sessions with FFmpeg transcode workers via session IDs, tokens, and timestamp alignment.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Root Cause Engine</h3>
+                    <p>Detects NVENC/QSV/VAAPI/AMF/CUDA GPU issues, disk exhaustion, permission errors, and bitstream faults.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Privacy-First & Offline</h3>
+                    <p>Runs locally with Electron safeStorage for optional read-only Emby API snapshots—no logs leave your machine.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-icon">📊</div>
+                    <h3>GUI, CLI & Exports</h3>
+                    <p>Interactive timeline in the desktop GUI, headless CLI automation, and one-click HTML, Markdown, and JSON reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tech Stack & <span class="text-gradient">CLI Usage</span></h2>
+            </div>
+            <div class="tech-tags">
+                <span class="tech-tag">Electron</span>
+                <span class="tech-tag">Node.js 18+</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Headless CLI</span>
+                <span class="tech-tag">JSON Rule Engine</span>
+            </div>
+            <div class="code-block">
+                <pre>git clone https://github.com/Eidolf/ER-Emby-LogAnalyzer.git
+cd ER-Emby-LogAnalyzer && npm install
+npm start</pre>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Part of the <a href="https://eidolf.github.io/">Eidolf Project Portfolio</a> • <a href="https://github.com/Eidolf/ER-Emby-LogAnalyzer" target="_blank" rel="noopener noreferrer">GitHub Repository</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
